@@ -1,0 +1,201 @@
+{
+  "main": {
+    "id": "1841762e6264a60d",
+    "type": "split",
+    "children": [
+      {
+        "id": "9f3f9cbe53edb85f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "fe5f849087441be5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Performance Management-M6/1.Performance Management.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "1.Performance Management"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "bc858d9a8c110254",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0e3d6ddc57bc7f9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "05b6ac686a96dd05",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "6429141aaa11b57f",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "c235d3e956caf734",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "8f5f6e57e88ea903",
+    "type": "split",
+    "children": [
+      {
+        "id": "e4f015ae75ab6b55",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "8d10c050f165bb45",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Performance Management-M6/1.Performance Management.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks for 1.Performance Management"
+            }
+          },
+          {
+            "id": "f834b7d3323281d4",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Performance Management-M6/1.Performance Management.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links from 1.Performance Management"
+            }
+          },
+          {
+            "id": "6a1206dfe6c278c2",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "035850fd2d6e18db",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2a0503c49516ee57",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Performance Management-M6/1.Performance Management.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline of 1.Performance Management"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "05b6ac686a96dd05",
+  "lastOpenFiles": [
+    "Performance Management-M6/2.Complete Workflow.md",
+    "2.Complete Workflow.md",
+    "Performance Management-M6/1.Performance Management.md",
+    "Onboarding-M1/2.Complete Workflow.md",
+    "Onboarding-M1/1.Onboarding.md",
+    "Performance Management-M6",
+    "Pasted image 20260629125822.png",
+    "ELC- Workflow Documentation/Untitled/desktop.ini",
+    "ELC- Workflow Documentation/Onboarding",
+    "Welcome.md",
+    "Onboarding-M1",
+    "desktop.ini"
+  ]
+}
